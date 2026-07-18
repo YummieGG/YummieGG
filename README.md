@@ -81,27 +81,12 @@ me = DataEngineer()
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/YummieGG/valorant-dwh-project">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YummieGG&repo=valorant-dwh-project&theme=github_dark&hide_border=true&border_radius=12&bg_color=0d1117&title_color=58a6ff&icon_color=8b949e&text_color=c9d1d9" />
-</a>
-<a href="https://github.com/YummieGG/dwh-project">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YummieGG&repo=dwh-project&theme=github_dark&hide_border=true&border_radius=12&bg_color=0d1117&title_color=58a6ff&icon_color=8b949e&text_color=c9d1d9" />
-</a>
-<a href="https://github.com/YummieGG/Invoice_databases">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YummieGG&repo=Invoice_databases&theme=github_dark&hide_border=true&border_radius=12&bg_color=0d1117&title_color=58a6ff&icon_color=8b949e&text_color=c9d1d9" />
-</a>
-
-</div>
-
 ### 📋 Project Details
 
 | Project | Description | Tech Stack |
 |---------|------------|------------|
 | 🎮 **[Valorant DWH Project](https://github.com/YummieGG/valorant-dwh-project)** | End-to-end data warehouse project with web crawling, data pipeline, and exploratory data analysis for Valorant esports data | `Python` `Web Crawler` `EDA` |
 | 🏗️ **[DWH Project](https://github.com/YummieGG/dwh-project)** | Data warehouse implementation with dimensional modeling, ETL processes, and SQL-based data transformations | `PL/pgSQL` `PostgreSQL` `SQL` |
-| 📄 **[Invoice Databases](https://github.com/YummieGG/Invoice_databases)** | Full-stack invoice database management system with interactive web interface | `JavaScript` `HTML/CSS` |
 
 ---
 
@@ -143,19 +128,6 @@ Pathumthepwitthayakarn School, Nongkhai
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YummieGG&show_icons=true&theme=github_dark&hide_border=true&border_radius=12&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&ring_color=58a6ff" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YummieGG&layout=compact&theme=github_dark&hide_border=true&border_radius=12&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="180"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YummieGG&theme=github-dark-blue&hide_border=true&border_radius=12&background=0d1117&ring=58a6ff&fire=3fb950&currStreakLabel=58a6ff" width="600"/>
-
-</div>
-
----
-
 ## 🌱 Currently Exploring
 
 <div align="center">
@@ -170,24 +142,6 @@ Pathumthepwitthayakarn School, Nongkhai
 </div>
 
 ---
-
-## 📬 Let's Connect!
-
-<div align="center">
-
-I'm always excited to collaborate on **Data Engineering** and **AI** projects!
-
-[![Email](https://img.shields.io/badge/📧_Email-mummycza9997@gmail.com-EA4335?style=for-the-badge)](mailto:mummycza9997@gmail.com)
-[![GitHub](https://img.shields.io/badge/💻_GitHub-@YummieGG-181717?style=for-the-badge)](https://github.com/YummieGG)
-[![Phone](https://img.shields.io/badge/📱_Phone-+66_80_821_4160-25D366?style=for-the-badge)]()
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=YummieGG&label=Profile%20Views&color=1f6feb&style=for-the-badge" alt="Profile Views"/>
-
----
-
-*"Data is the new oil, and engineers are the refiners."* ⚡
 
 </div>
 
