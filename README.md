@@ -143,6 +143,19 @@ Pathumthepwitthayakarn School, Nongkhai
 
 ---
 
+## 📬 Let's Connect!
+
+<div align="center">
+
+I'm always excited to collaborate on **Data Engineering** and **AI** projects!
+
+[![Email](https://img.shields.io/badge/📧_Email-mummycza9997@gmail.com-EA4335?style=for-the-badge)](mailto:mummycza9997@gmail.com)
+[![GitHub](https://img.shields.io/badge/💻_GitHub-@YummieGG-181717?style=for-the-badge)](https://github.com/YummieGG)
+[![Phone](https://img.shields.io/badge/📱_Phone-+66_80_821_4160-25D366?style=for-the-badge)]()
+
+---
+
+
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=120&section=footer" width="100%"/>
